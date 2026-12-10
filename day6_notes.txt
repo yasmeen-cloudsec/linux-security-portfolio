@@ -1,0 +1,22 @@
+Day 6 - Firewall and SSH Hardening
+
+1. UFW Firewall:
+- Default incoming: deny
+- Default outgoing: allow
+- SSH port 22/tcp: allowed
+- UFW enabled
+
+2. SSH Hardening:
+- PermitRootLogin no
+- PasswordAuthentication no
+
+3. SSH Key Authentication:
+- Generated Ed25519 SSH key
+- Added public key to authorized_keys
+- Tested key-based login successfully
+
+4. Verification:
+- SSH service active and running
+- SSH listening on port 22
+- Password login rejected
+- Public key login successful
